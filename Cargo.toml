@@ -5,7 +5,6 @@ edition = "2024"
 description = "Diagnostics for SVOD services and their dependencies."
 license = "Apache-2.0"
 repository = "https://github.com/svod-platform/svod-plugin-observability"
-publish = false
 
 [lints.clippy]
 unwrap_used = "deny"
